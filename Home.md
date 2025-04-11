@@ -1,1 +1,1 @@
-Welcome to the Sim-city wiki!
+Through this system engineers track city growth simulation of residential commercial and industrial segments. The system operates based on predetermined rules through which the zones maintain associations with pollution and infrastructure resources along with economic requirements. The model advances through separate time frames before it either stops because the development ends or reaches its predefined timeframe.
