@@ -16,7 +16,7 @@ The component starts by processing the simulation configuration file where the l
     int refreshRate;
 };
 struct Cell {
-    char zoneType; // R, C, I, T, -, #, or P
+    char zoneType;
     int population;
     int pollution;
 };
